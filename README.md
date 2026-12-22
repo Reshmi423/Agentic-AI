@@ -1,2 +1,2 @@
 # Agentic-AI
-Agentic-AI platfrom 
+An enterprise agentic AI platform
